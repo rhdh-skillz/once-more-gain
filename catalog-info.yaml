@@ -1,0 +1,18 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: once-more-gain
+  title: once-more-gain
+  annotations:
+    github.com/project-slug: rhdh-skillz/once-more-gain
+    backstage.io/kubernetes-id: once-more-gain
+    argocd/app-name: once-more-gain
+    argocd/app-selector: 'once-more-gain'
+  tags:
+    - quarkus
+    - java
+    - maven
+spec:
+  type: service
+  owner: superusers
+  lifecycle: experimental
