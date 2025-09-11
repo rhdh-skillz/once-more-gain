@@ -6,7 +6,6 @@ metadata:
   annotations:
     github.com/project-slug: rhdh-skillz/once-more-gain
     backstage.io/kubernetes-id: once-more-gain
-    argocd/app-name: once-more-gain
     argocd/app-selector: 'once-more-gain'
   tags:
     - quarkus
